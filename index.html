@@ -1,105 +1,843 @@
 <!doctype html>
 <html lang="en-AU">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Suzanne Pan — Urban hydrology &amp; software</title>
-<meta name="description" content="Suzanne Pan studies trees, infiltration and urban flood risk at Flinders University in Adelaide. Research, publications and programming notes.">
-<link rel="stylesheet" href="pan.css">
+
+  <meta charset="utf-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>
+    Suzanne Pan — Urban Hydrology & Computational Modelling
+  </title>
+
+  <meta name="description"
+        content="Suzanne Pan is a PhD candidate at Flinders University researching urban hydrology, stormwater management, nature-based flood mitigation and computational modelling.">
+
+  <meta name="author" content="Suzanne Pan">
+
+  <link rel="stylesheet" href="pan.css">
+
 </head>
+
 <body>
-<a class="skip" href="#work">Skip to research</a>
-<header id="top">
-<img class="scene" src="wetland.png" alt="AI-generated illustration of a winding urban wetland bordered by eucalyptus trees" fetchpriority="high">
-<nav aria-label="Main">
-<a class="mark" href="#top" aria-label="Suzanne Pan home">S<i>P</i></a>
-<a href="#work">Research</a><button data-open="bio">Profile</button><a href="#writing">Writing</a><a href="#contact">Contact</a>
-</nav>
-<div class="hero">
-<div class="label">Urban hydrology &nbsp; / &nbsp; Software development</div>
-<h1>Suzanne <i>Pan</i></h1>
-<p>How much rain can a city absorb? I study how trees and infiltration systems work together to reduce flooding.</p>
-<button class="pill" data-open="phd">Inside my research <span>↗</span></button>
-</div>
-<div class="baseline"><span>Adelaide, Australia</span><a href="#work">Explore &nbsp; ↓</a></div>
-</header>
-<main>
-<section id="work">
-<div class="label">01 &nbsp; / &nbsp; Selected research</div>
-<h2>Water in the <i>city</i></h2>
-<div class="tiles">
-<button class="tile" data-open="phd"><span class="num">01</span><span class="arrow">↗</span><strong>Trees &amp;<br>stormwater</strong><span class="desc">Urban drainage · EPA SWMM</span></button>
-<button class="tile" data-open="climate"><span class="num">02</span><span class="arrow">↗</span><strong>Changing<br>climates</strong><span class="desc">Climate projections · CMIP6</span></button>
-<button class="tile" data-open="code"><span class="num">03</span><span class="arrow">↗</span><strong>Modelling<br>with code</strong><span class="desc">Automation · Python</span></button>
-</div>
-</section>
-<section class="about">
-<div><div class="label">02 &nbsp; / &nbsp; Profile</div><h2>Suzanne <i>Pan</i></h2></div>
-<div><p>I’m a PhD researcher at Flinders University. My path to urban hydrology took me from water engineering in China to flood risk management in Europe and software development at Thoughtworks.</p>
-<p>Today I use those skills to build and test models of what happens to rain after it reaches a street.</p>
-<button class="line" data-open="bio">Education &amp; experience　↗</button></div>
-</section>
-<section id="writing">
-<div class="label">03 &nbsp; / &nbsp; Writing</div><h2>Paper &amp; <i>notes</i></h2>
-<a class="row" href="https://www.sciencedirect.com/science/article/pii/S259012302401497X"><span>2024 · Journal article</span><strong>Integrated risk analysis for urban flooding under changing climates<small>W. Yang, Z. Zhao, L. Pan et al. · Results in Engineering, 24, 103243</small></strong><span>↗</span></a>
-<a class="row" href="https://lipingpan101.github.io/blog/Git%20Basics"><span>2023 · Technical note</span><strong>Git Basics<small>A quick reference for working with branches and commits</small></strong><span>↗</span></a>
-</section>
-</main>
-<footer id="contact">
-<div class="label">04 &nbsp; / &nbsp; Contact</div><h2>Get in <i>touch</i></h2>
-<a class="line" href="mailto:susiepan101@gmail.com">susiepan101@gmail.com ↗</a>
-<a class="line" href="https://github.com/lipingpan101">GitHub ↗</a>
-<div class="baseline"><span>Wetland illustration · Generated with OpenAI</span><a href="#top">Back to top ↑</a></div>
-</footer>
-<dialog aria-labelledby="panel-title"><form method="dialog"><button aria-label="Close panel" autofocus>Close &nbsp; ×</button></form><div id="panel"></div></dialog>
-<template id="phd">
-<div class="label">Doctoral research · 2024–present</div>
-<h2 id="panel-title">Trees &amp; <i>stormwater</i></h2>
-<p>When a storm hits a paved street, much of the rain flows towards drains. What changes if we direct some of that water into the soil near trees?</p>
-<p>At Flinders University, I develop and calibrate stormwater models in EPA SWMM. I use them to investigate how infiltration systems and vegetation affect runoff and flood risk. Sensitivity analysis helps me identify which model parameters most influence those estimates.</p>
-<h3>PhD project</h3><p>Investigating the Mutual Benefits of Infiltration Systems and Trees for Urban Flood Risk Mitigation.</p>
-<button class="line" data-open="code">Explore the modelling workflow ↗</button>
-</template>
-<template id="climate">
-<div class="label">Flood risk · Climate adaptation</div>
-<h2 id="panel-title">Changing <i>climates</i></h2>
-<p>During my master’s at TU Dresden and IHE Delft, I studied how regional climate projections could inform flood risk assessments. That research contributed to our 2024 paper in <i>Results in Engineering</i>.</p>
-<p>As a visiting research student at Flinders, I used CMIP6 climate models to develop rainfall and temperature projections for South Australia. I translated those projections into technical factsheets for industry partners.</p>
-<a class="line" href="https://www.sciencedirect.com/science/article/pii/S259012302401497X">Read the article ↗</a>
-</template>
-<template id="code">
-<div class="label">Computational hydrology</div>
-<h2 id="panel-title">Modelling <i>with code</i></h2>
-<p>Running a drainage model once answers a narrow question. Repeating it with different parameters helps me understand which assumptions matter most.</p>
-<p>I write Python scripts to automate simulations, process model outputs and visualise the differences between runs. My experience at Thoughtworks informs how I organise, test and maintain that code.</p>
-<h3>Tools</h3><p>Python, R, Java, JavaScript, MySQL, EPA SWMM, HYDRUS, MIKE Urban, HEC-RAS, ArcGIS and QGIS.</p>
-<a class="line" href="https://github.com/lipingpan101">Visit GitHub ↗</a>
-</template>
-<template id="bio">
-<div class="label">Profile · Adelaide</div>
-<h2 id="panel-title">Suzanne <i>Pan</i></h2>
-<h3>Education</h3>
-<p><b>2024–present · Flinders University</b><br>PhD in Science and Engineering<br>Expected September 2027</p>
-<p><b>2020–22 · TU Dresden &amp; IHE Delft</b><br>MSc in Flood Risk Management<br>Erasmus Mundus Scholarship, 2020</p>
-<p><b>2015–19 · Wuhan University</b><br>BEng in Hydraulic and Hydropower Engineering</p>
-<h3>Experience</h3>
-<p><b>2026 · Teaching assistant, Flinders University</b><br>Teaching groundwater recharge modelling with HYDRUS-1D.</p>
-<p><b>2023–24 · Visiting research student, Flinders University</b><br>Climate projections for South Australia.</p>
-<p><b>2022–23 · Software developer, Thoughtworks</b><br>Application development, databases and software testing.</p>
-<p><b>2019 · Water resources engineer, Zhongzuan</b><br>Hydrological and hydraulic analysis for regional planning.</p>
-</template>
-<script>
-const dialog=document.querySelector('dialog'), panel=document.querySelector('#panel');
-document.addEventListener('click',event=>{
- const trigger=event.target.closest('[data-open]');
- if(!trigger)return;
- panel.replaceChildren(document.getElementById(trigger.dataset.open).content.cloneNode(true));
- if(!dialog.open)dialog.showModal();
- dialog.scrollTop=0;
- dialog.querySelector('button').focus();
-});
-dialog.addEventListener('click',event=>{
- if(event.target===dialog && event.clientX<dialog.getBoundingClientRect().left)dialog.close();
-});
-</script>
-</body></html>
+
+  <a class="skip" href="#work">
+    Skip to research
+  </a>
+
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+
+  <header id="top">
+
+    <img
+      class="scene"
+      src="wetland.png"
+      alt="An illustrative urban wetland surrounded by eucalyptus trees"
+      fetchpriority="high"
+    >
+
+
+    <!-- Navigation -->
+
+    <nav aria-label="Main">
+
+      <a class="mark"
+         href="#top"
+         aria-label="Suzanne Pan home">
+        S<i>P</i>
+      </a>
+
+      <a href="#work">Research</a>
+
+      <button data-open="bio">
+        Profile
+      </button>
+
+      <a href="#writing">Writing</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <!-- Main introduction -->
+
+    <div class="hero">
+
+      <div class="label">
+        Urban hydrology &nbsp; / &nbsp; Computational modelling
+      </div>
+
+      <h1>Suzanne <i>Pan</i></h1>
+
+      <p>
+        How much rain can a city absorb?
+        I explore how trees and infiltration systems
+        can work together to reduce urban flooding
+        and make better use of stormwater.
+      </p>
+
+      <button class="pill" data-open="phd">
+        Discover my research
+        <span>↗</span>
+      </button>
+
+    </div>
+
+
+    <!-- Hero bottom -->
+
+    <div class="baseline">
+
+      <span>Adelaide, Australia</span>
+
+      <a href="#work">
+        Explore &nbsp; ↓
+      </a>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- ==========================================
+         01. RESEARCH INTERESTS
+         ========================================== -->
+
+    <section id="work">
+
+      <div class="label">
+        01 &nbsp; / &nbsp; Research interests
+      </div>
+
+      <h2>
+        Water, Climate &amp; <i>Code</i>
+      </h2>
+
+
+      <div class="tiles">
+
+        <!-- Research 01 -->
+
+        <button class="tile" data-open="phd">
+
+          <span class="num">01</span>
+
+          <span class="arrow">↗</span>
+
+          <strong>
+            Trees &amp;<br>
+            Stormwater
+          </strong>
+
+          <span class="desc">
+            Urban hydrology · Nature-based solutions
+          </span>
+
+        </button>
+
+
+        <!-- Research 02 -->
+
+        <button class="tile" data-open="climate">
+
+          <span class="num">02</span>
+
+          <span class="arrow">↗</span>
+
+          <strong>
+            Climate &amp;<br>
+            Flood Risk
+          </strong>
+
+          <span class="desc">
+            Climate projections · Flood modelling
+          </span>
+
+        </button>
+
+
+        <!-- Research 03 -->
+
+        <button class="tile" data-open="code">
+
+          <span class="num">03</span>
+
+          <span class="arrow">↗</span>
+
+          <strong>
+            Research<br>
+            with Code
+          </strong>
+
+          <span class="desc">
+            Scientific computing · Python
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         02. PERSONAL PROFILE
+         ========================================== -->
+
+    <section class="about" id="about">
+
+      <div>
+
+        <div class="label">
+          02 &nbsp; / &nbsp; Profile
+        </div>
+
+        <h2>
+          Suzanne <i>Pan</i>
+        </h2>
+
+      </div>
+
+
+      <div>
+
+        <p>
+          I’m a PhD candidate at Flinders University,
+          based in Adelaide, Australia.
+        </p>
+
+        <p>
+          My journey has taken me from hydraulic and
+          hydropower engineering in China to flood risk
+          management in Europe and software development
+          at Thoughtworks.
+        </p>
+
+        <p>
+          Today, I bring these experiences together
+          to explore how cities can manage stormwater
+          more sustainably through hydrological modelling,
+          data analysis and nature-based solutions.
+        </p>
+
+        <button class="line" data-open="bio">
+          Education &amp; experience &nbsp; ↗
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         03. PUBLICATIONS AND NOTES
+         ========================================== -->
+
+    <section id="writing">
+
+      <div class="label">
+        03 &nbsp; / &nbsp; Writing
+      </div>
+
+      <h2>
+        Publications &amp; <i>Notes</i>
+      </h2>
+
+
+      <!-- Journal publication -->
+
+      <a class="row"
+         href="https://www.sciencedirect.com/science/article/pii/S259012302401497X"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span>
+          2024 · Journal article
+        </span>
+
+        <strong>
+
+          Integrated risk analysis for urban flooding
+          under changing climates
+
+          <small>
+            W. Yang, Z. Zhao, L. Pan et al.
+            · Results in Engineering, 24, 103243
+          </small>
+
+        </strong>
+
+        <span>↗</span>
+
+      </a>
+
+
+      <!-- Technical note -->
+
+      <a class="row"
+         href="https://lipingpan101.github.io/blog/Git%20Basics"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span>
+          2023 · Technical note
+        </span>
+
+        <strong>
+
+          Git Basics
+
+          <small>
+            A quick reference for working with branches,
+            commits and version control.
+          </small>
+
+        </strong>
+
+        <span>↗</span>
+
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================
+       04. CONTACT
+       ========================================== -->
+
+  <footer id="contact">
+
+    <div class="label">
+      04 &nbsp; / &nbsp; Contact
+    </div>
+
+    <h2>
+      Get in <i>touch</i>
+    </h2>
+
+    <p>
+      I’m always happy to connect with researchers,
+      engineers and developers interested in water,
+      climate and computational modelling.
+    </p>
+
+
+    <!-- Email -->
+
+    <a class="line"
+       href="mailto:susiepan101@gmail.com">
+
+      susiepan101@gmail.com &nbsp; ↗
+
+    </a>
+
+
+    <!-- GitHub -->
+
+    <a class="line"
+       href="https://github.com/lipingpan101"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      GitHub &nbsp; ↗
+
+    </a>
+
+
+    <!-- Research group -->
+
+    <a class="line"
+       href="https://lipingpan101.github.io/ecoh2ome/"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      EcoH₂OMe Research Group &nbsp; ↗
+
+    </a>
+
+
+    <!-- Footer bottom -->
+
+    <div class="baseline">
+
+      <span>
+        © <span id="year"></span> Suzanne Pan
+        &nbsp; · &nbsp;
+        Wetland illustration generated with OpenAI
+      </span>
+
+      <a href="#top">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ==========================================
+       POPUP PANEL STRUCTURE
+       ========================================== -->
+
+  <dialog aria-labelledby="panel-title">
+
+    <form method="dialog">
+
+      <button aria-label="Close panel" autofocus>
+        Close &nbsp; ×
+      </button>
+
+    </form>
+
+    <div id="panel"></div>
+
+  </dialog>
+
+
+  <!-- ==========================================
+       POPUP 01
+       TREES AND STORMWATER
+       ========================================== -->
+
+  <template id="phd">
+
+    <div class="label">
+      Doctoral research · 2024–present
+    </div>
+
+    <h2 id="panel-title">
+      Trees &amp; <i>Stormwater</i>
+    </h2>
+
+    <p>
+      When rain falls on paved surfaces, much of it
+      flows directly into stormwater drains.
+      What if we could capture that water and put
+      it to better use?
+    </p>
+
+    <p>
+      My PhD research at Flinders University
+      investigates the mutual benefits of urban trees
+      and infiltration systems for sustainable
+      stormwater management.
+    </p>
+
+    <p>
+      My research focuses on three interconnected
+      questions.
+    </p>
+
+
+    <h3>01. Water harvesting</h3>
+
+    <p>
+      How much stormwater can be captured and used
+      to meet non-potable water demand?
+    </p>
+
+    <p>
+      I assess the potential for stormwater harvesting
+      to provide an alternative water resource while
+      reducing surface runoff.
+    </p>
+
+
+    <h3>02. Trees and infiltration</h3>
+
+    <p>
+      Can the presence of trees improve the performance
+      of infiltration systems?
+    </p>
+
+    <p>
+      I investigate how trees influence water-level
+      recession and the recovery of storage capacity
+      between rainfall events.
+    </p>
+
+
+    <h3>03. Catchment-scale performance</h3>
+
+    <p>
+      How do individual infiltration systems perform
+      when implemented across an urban catchment?
+    </p>
+
+    <p>
+      I use hydrological modelling to investigate
+      how these systems can be designed and distributed
+      to maximise their benefits for flood mitigation
+      and sustainable water management.
+    </p>
+
+
+    <button class="line" data-open="code">
+      Explore my modelling workflow &nbsp; ↗
+    </button>
+
+  </template>
+
+
+  <!-- ==========================================
+       POPUP 02
+       CLIMATE AND FLOOD RISK
+       ========================================== -->
+
+  <template id="climate">
+
+    <div class="label">
+      Flood risk · Climate adaptation
+    </div>
+
+    <h2 id="panel-title">
+      Climate &amp; <i>Flood Risk</i>
+    </h2>
+
+    <p>
+      How might climate change reshape the way
+      we understand and manage flood risk?
+    </p>
+
+
+    <h3>Flood risk under climate change</h3>
+
+    <p>
+      During my Erasmus Mundus Joint Master's
+      Programme in Flood Risk Management,
+      I investigated how regional climate projections
+      could inform flood risk assessments.
+    </p>
+
+    <p>
+      My master's research contributed to a
+      peer-reviewed publication on integrated
+      urban flood risk analysis under changing climates.
+    </p>
+
+
+    <h3>Climate projections</h3>
+
+    <p>
+      As a visiting research student at Flinders
+      University, I developed rainfall and temperature
+      projections using CMIP6 global climate models
+      to support climate adaptation research
+      in South Australia.
+    </p>
+
+    <p>
+      I also communicated climate modelling results
+      through technical factsheets tailored to
+      industry stakeholders.
+    </p>
+
+
+    <h3>Related publication</h3>
+
+    <p>
+      <i>
+        Integrated risk analysis for urban flooding
+        under changing climates.
+      </i>
+      <br>
+      Results in Engineering, 2024.
+    </p>
+
+    <a class="line"
+       href="https://www.sciencedirect.com/science/article/pii/S259012302401497X"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      Read the publication &nbsp; ↗
+
+    </a>
+
+  </template>
+
+
+  <!-- ==========================================
+       POPUP 03
+       RESEARCH WITH CODE
+       ========================================== -->
+
+  <template id="code">
+
+    <div class="label">
+      Computational hydrology
+    </div>
+
+    <h2 id="panel-title">
+      Research <i>with Code</i>
+    </h2>
+
+    <p>
+      Programming is an integral part of how
+      I approach scientific research.
+    </p>
+
+    <p>
+      I use Python to automate hydrological
+      simulations, process large datasets,
+      conduct sensitivity analyses and visualise
+      model outputs.
+    </p>
+
+    <p>
+      My experience as a software developer at
+      Thoughtworks continues to influence how
+      I build reliable, reproducible and maintainable
+      research workflows.
+    </p>
+
+
+    <h3>Modelling and automation</h3>
+
+    <p>
+      I develop and calibrate EPA SWMM models
+      to simulate urban stormwater processes.
+      By combining numerical modelling with Python,
+      I can automate simulation workflows and
+      systematically investigate how different
+      parameters influence model behaviour.
+    </p>
+
+
+    <h3>Programming &amp; data</h3>
+
+    <p>
+      Python, R, Java, JavaScript and MySQL
+    </p>
+
+
+    <h3>Hydrological modelling</h3>
+
+    <p>
+      EPA SWMM, HYDRUS, MIKE Urban and HEC-RAS
+    </p>
+
+
+    <h3>Geospatial analysis</h3>
+
+    <p>
+      ArcGIS and QGIS
+    </p>
+
+
+    <h3>Engineering &amp; design</h3>
+
+    <p>
+      AutoCAD and Revit
+    </p>
+
+
+    <a class="line"
+       href="https://github.com/lipingpan101"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      Explore my GitHub &nbsp; ↗
+
+    </a>
+
+  </template>
+
+
+  <!-- ==========================================
+       POPUP 04
+       EDUCATION AND EXPERIENCE
+       ========================================== -->
+
+  <template id="bio">
+
+    <div class="label">
+      Profile · Adelaide, Australia
+    </div>
+
+    <h2 id="panel-title">
+      Suzanne <i>Pan</i>
+    </h2>
+
+
+    <!-- Education -->
+
+    <h3>Education</h3>
+
+    <p>
+      <b>2024–Present</b>
+      <br>
+      PhD in Science and Engineering
+      <br>
+      Flinders University, Australia
+      <br>
+      <i>Expected completion: September 2027</i>
+    </p>
+
+    <p>
+      <b>2020–2022</b>
+      <br>
+      MSc in Flood Risk Management
+      <br>
+      Erasmus Mundus Joint Master's Programme
+      <br>
+      TU Dresden, Germany
+      <br>
+      IHE Delft, the Netherlands
+    </p>
+
+    <p>
+      <b>2015–2019</b>
+      <br>
+      BEng in Hydraulic and Hydropower Engineering
+      <br>
+      Wuhan University, China
+    </p>
+
+
+    <!-- Professional experience -->
+
+    <h3>Experience</h3>
+
+    <p>
+      <b>2026 · Teaching Assistant</b>
+      <br>
+      Flinders University, Australia
+      <br>
+      Provided practical instruction in groundwater
+      recharge modelling using HYDRUS-1D.
+    </p>
+
+    <p>
+      <b>2023–2024 · Visiting Research Student</b>
+      <br>
+      Flinders University, Australia
+      <br>
+      Developed climate projections to support
+      climate adaptation research in South Australia.
+    </p>
+
+    <p>
+      <b>2022–2023 · Software Developer</b>
+      <br>
+      Thoughtworks, China
+      <br>
+      Worked on software development, database
+      management, testing and quality assurance
+      within Agile teams.
+    </p>
+
+    <p>
+      <b>2019 · Water Resources Engineer</b>
+      <br>
+      Zhongzuan, China
+      <br>
+      Conducted hydrological and hydraulic analyses
+      to support water resources planning and
+      infrastructure design.
+    </p>
+
+
+    <!-- Awards -->
+
+    <h3>Awards &amp; scholarships</h3>
+
+    <p>
+      <b>2020 · Erasmus Mundus Scholarship</b>
+      <br>
+      European Commission
+    </p>
+
+    <p>
+      A competitive international scholarship
+      awarded in recognition of academic excellence.
+    </p>
+
+
+    <!-- Contact -->
+
+    <a class="line"
+       href="mailto:susiepan101@gmail.com">
+
+      Get in touch &nbsp; ↗
+
+    </a>
+
+  </template>
+
+
+  <!-- ==========================================
+       JAVASCRIPT
+       ========================================== -->
+
+  <script>
+
+    // Automatically update copyright year
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
+
+    // Popup panels
+
+    const dialog = document.querySelector('dialog');
+
+    const panel = document.querySelector('#panel');
+
+
+    // Open a popup panel
+
+    document.addEventListener('click', event => {
+
+      const trigger = event.target.closest('[data-open]');
+
+      if (!trigger) return;
+
+      const template = document.getElementById(
+        trigger.dataset.open
+      );
+
+      if (!template) return;
+
+      panel.replaceChildren(
+        template.content.cloneNode(true)
+      );
+
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+
+      dialog.scrollTop = 0;
+
+      dialog.querySelector('button').focus();
+
+    });
+
+
+    // Close popup when clicking outside
+
+    dialog.addEventListener('click', event => {
+
+      if (
+        event.target === dialog &&
+        event.clientX < dialog.getBoundingClientRect().left
+      ) {
+        dialog.close();
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>
