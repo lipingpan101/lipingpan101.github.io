@@ -61,3 +61,151 @@ dialog p{font-size:17px}
 }
 @media(max-width:375px){nav{gap:10px;font-size:11px}:root{--pad:5vw}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* ========================================
+   HERO — QUIET LUXURY
+   ======================================== */
+
+.hero {
+  margin: auto 0;
+  padding: 90px 0;
+  max-width: 650px;
+}
+
+/* Professional title */
+
+.hero .label {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 3.5px;
+  color: #e2c99a;
+  margin-bottom: 24px;
+}
+
+/* Suzanne Pan */
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(46px, 5.5vw, 88px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0 0 28px;
+}
+
+.hero h1 i {
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Introduction */
+
+.hero p {
+  font-family: Arial, sans-serif;
+  font-size: clamp(16px, 1.15vw, 18px);
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.2px;
+  max-width: 460px;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 0 32px;
+}
+
+/* Research button */
+
+.hero .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+
+  padding: 13px 25px;
+  margin-top: 0;
+
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.8px;
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 4px;
+
+  background: transparent;
+  color: #f8f5ed;
+
+  transition: all 0.4s ease;
+}
+
+.hero .pill span {
+  font-size: 17px;
+  transition: transform 0.4s ease;
+}
+
+.hero .pill:hover {
+  background: #f8f5ed;
+  color: #112f2a;
+}
+
+.hero .pill:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* Navigation */
+
+header nav {
+  padding: 28px 0;
+}
+
+header nav a:not(.mark),
+header nav button {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.6px;
+}
+
+/* SP monogram */
+
+.mark {
+  font-size: 36px;
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 10vw, 64px);
+    margin-bottom: 22px;
+  }
+
+  .hero .label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    line-height: 1.75;
+    max-width: 95%;
+  }
+
+  .hero .pill {
+    font-size: 12px;
+    padding: 12px 20px;
+  }
+
+  header nav a:not(.mark),
+  header nav button {
+    font-size: 11px;
+    letter-spacing: 0.2px;
+  }
+
+  .mark {
+    font-size: 30px;
+  }
+
+}
